@@ -18,7 +18,7 @@
         "svelte": "^5.57.3",
         "svelte-check": "^4.7.9",
         "svelte-hash": "^2.0.0",
-        "svelte-preprocess": "^6.0.5",
+        "svelte-preprocess": "^6.0.6",
         "tslib": "^2.8.1",
         "typescript": "^5.9.3",
         "vite": "^7.3.1",
@@ -769,7 +769,7 @@
 
     "svelte-hash": ["svelte-hash@2.0.0", "", { "peerDependencies": { "svelte": "5.x" } }, "sha512-L4+FOht2qei/kvGq5XwwEBr889VLZD1XZh0TdVSWUWOr3Wglco9RAJgz5xHnuzNKdOHvgBCL5YyiiaMEGKZv6Q=="],
 
-    "svelte-preprocess": ["svelte-preprocess@6.0.5", "", { "peerDependencies": { "@babel/core": "^7.10.2", "coffeescript": "^2.5.1", "less": "^3.11.3 || ^4.0.0", "postcss": "^7 || ^8", "postcss-load-config": ">=3", "pug": "^3.0.0", "sass": "^1.26.8", "stylus": ">=0.55", "sugarss": "^2.0.0 || ^3.0.0 || ^4.0.0", "svelte": "^4.0.0 || ^5.0.0-next.100 || ^5.0.0", "typescript": "^5.0.0 || ^6.0.0" }, "optionalPeers": ["@babel/core", "coffeescript", "less", "postcss", "postcss-load-config", "pug", "sass", "stylus", "sugarss", "typescript"] }, "sha512-sgwew5yV/2eMeQobIWgAxCNarKwiTUDIc3siAUbq3sp0G6ONtzk0W+wJihMdqjbYb3iGU3ubpGv0usnnuXT3qg=="],
+    "svelte-preprocess": ["svelte-preprocess@6.0.6", "", { "peerDependencies": { "@babel/core": "^7.10.2", "coffeescript": "^2.5.1", "less": "^3.11.3 || ^4.0.0", "postcss": "^7 || ^8", "postcss-load-config": ">=3", "pug": "^3.0.0", "sass": "^1.26.8", "stylus": ">=0.55", "sugarss": "^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0", "svelte": "^4.0.0 || ^5.0.0-next.100 || ^5.0.0", "typescript": "^5.0.0 || ^6.0.0" }, "optionalPeers": ["@babel/core", "coffeescript", "less", "postcss", "postcss-load-config", "pug", "sass", "stylus", "sugarss", "typescript"] }, "sha512-LPHkzQFTATAgUG954hJmNYrfG1Yt6jV8pR4QAx1fCK2ATZKbedopInM4htHw/Aow+x37spXSAKSKRWubVBGvtQ=="],
 
     "temp-dir": ["temp-dir@2.0.0", "", {}, ""],
 
